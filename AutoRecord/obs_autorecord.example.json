@@ -1,0 +1,13 @@
+{
+  "upload_url": "http://10.0.8.36:8470/upload",
+  "upload_key": "",
+  "keep_uploaded_days": 3,
+  "upload_limit_kbps": 0,
+  "upload_min_age_sec": 60,
+  "detect": "any",
+  "start_debounce_sec": 4,
+  "stop_debounce_sec": 90,
+  "max_recording_min": 240,
+  "extra_ignore_apps": [],
+  "launch_obs": true
+}

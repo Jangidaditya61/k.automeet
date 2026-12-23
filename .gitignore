@@ -1,0 +1,11 @@
+# private / machine-specific: never commit
+Recordings/
+AutoRecord/obs_autorecord.json
+OBS-Studio-33.0.3/config/obs-studio/plugin_config/obs-websocket/config.json
+OBS-Studio-33.0.3/config/obs-studio/logs/
+OBS-Studio-33.0.3/config/obs-studio/crashes/
+OBS-Studio-33.0.3/config/obs-studio/profiler_data/
+OBS-Studio-33.0.3/config/obs-studio/.sentinel/
+__pycache__/
+.pytest_cache/
+.venv/
